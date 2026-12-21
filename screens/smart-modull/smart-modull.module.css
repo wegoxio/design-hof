@@ -1,0 +1,71 @@
+.page { background: #fff; color: #080808; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.45; padding: 50px 40px 100px; }
+.container { max-width: 1300px; margin-inline: auto; }
+.container > * + * { margin-top: 100px; }
+.page h1, .page h2, .page h3, .page p { margin: 0; }
+.page h2 { font-size: 26px; font-weight: 700; line-height: 1.2; }
+.page p + p { margin-top: 16px; }
+.page a { text-underline-offset: 3px; }
+.page p a { text-decoration: underline; overflow-wrap: anywhere; }
+.page a:focus-visible { outline: 2px solid currentColor; outline-offset: 6px; }
+.banner { min-height: 250px; display: grid; grid-template-columns: 170px minmax(0, 1fr); align-items: center; gap: 48px; padding: 30px 60px; background: linear-gradient(90deg, #353535 0%, #929292 58%, #fafafa 100%); color: #fff; }
+.banner h1, .banner h2 { font-size: 30px; line-height: 1.2; font-weight: 700; }
+.banner > div { max-width: 650px; }
+.banner p { margin-top: 18px; }
+.groupLogo { width: 170px; height: 170px; object-fit: contain; }
+.languageLink { display: inline-block; margin-top: 20px; font-size: 14px; text-transform: uppercase; }
+.languageLink:hover { text-decoration: underline; }
+.split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 40px; }
+.copy { padding-inline: 10px; }
+.copy h2 { margin-bottom: 20px; }
+.introPhoto { display: block; width: 100%; aspect-ratio: 2; height: auto; object-fit: cover; }
+.culture > h2 { text-align: center; margin-bottom: 65px; }
+.values { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; padding-inline: 10px; }
+.values h3 { font-size: 22px; font-weight: 400; text-align: center; min-height: 76px; padding-bottom: 28px; border-bottom: 1px solid #111; margin-bottom: 34px; }
+.brands { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 65px 30px; padding: 50px 15px 0; }
+.photo { display: block; width: 100%; height: auto; aspect-ratio: 1.6; object-fit: cover; }
+.brandLogo { display: block; width: 120px; height: 120px; object-fit: contain; }
+.brand h3 { margin: 24px 0 18px; }
+.project { margin-top: 100px; }
+.projectLink { display: inline-block; margin-top: 36px; border: 1px solid #000; border-radius: 3px; background: #000; color: #fff; padding: 10px 24px; font-size: 14px; font-weight: 700; text-transform: uppercase; transition: background 180ms, color 180ms; }
+.projectLink:hover { background: #fff; color: #000; }
+.stores { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; padding: 80px 15px 0; }
+.stores h3 { font-size: 16px; font-weight: 700; margin: 18px 0; }
+.storeLogo { height: 70px; display: flex; align-items: center; }
+.storeLogo img { width: 110px; height: 70px; object-fit: contain; object-position: left center; }
+.stores section:first-child .storeLogo img { width: 65px; height: 65px; }
+.page [data-reveal] { transition: opacity 650ms ease, transform 650ms cubic-bezier(.2,.65,.3,1); }
+.page [data-reveal="pending"] { opacity: 0; transform: translateY(24px); }
+.page [data-reveal="visible"] { opacity: 1; transform: none; }
+.page [data-reveal="pending"]:focus-within { opacity: 1; transform: none; }
+@media (max-width: 1000px) {
+  .banner { padding-inline: 35px; gap: 30px; grid-template-columns: 145px minmax(0, 1fr); }
+  .groupLogo { width: 145px; height: 145px; }
+  .banner h1, .banner h2 { font-size: 27px; }
+  .values { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 25px; }
+  .values h3 { min-height: 60px; margin-bottom: 24px; }
+}
+@media (max-width: 700px) {
+  .page { padding: 28px 20px 60px; }
+  .container > * + *, .project { margin-top: 60px; }
+  .banner { min-height: 220px; padding: 20px 25px 30px; grid-template-columns: 1fr; gap: 0; background: linear-gradient(105deg, #353535, #868686); }
+  .groupLogo { width: 135px; height: 115px; }
+  .banner h1, .banner h2 { font-size: 26px; }
+  .banner p { font-size: 15px; }
+  .split { grid-template-columns: 1fr; gap: 28px; }
+  .copy { padding: 0; }
+  .culture > h2 { margin-bottom: 36px; }
+  .values { padding: 0; gap: 35px 20px; }
+  .values h3 { font-size: 19px; min-height: 80px; padding-bottom: 20px; margin-bottom: 20px; }
+  .brands { grid-template-columns: 1fr; padding: 35px 0 0; gap: 45px; }
+  .brand h3 { margin-top: 15px; margin-bottom: 12px; }
+  .brandLogo { width: 110px; height: 110px; }
+  .stores { grid-template-columns: 1fr; padding: 40px 0 0; gap: 40px; }
+}
+@media (max-width: 380px) {
+  .values { grid-template-columns: 1fr; }
+  .values h3 { min-height: 0; text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page [data-reveal], .projectLink { transition: none; }
+  .page [data-reveal="pending"] { opacity: 1; transform: none; }
+}

@@ -1,0 +1,484 @@
+{
+  "en": {
+    "language": "en",
+    "title": "Comprehensive Integral Space Solutions",
+    "switchLabel": "View this page in Spanish",
+    "switchHref": "/smart-modull-es",
+    "who": {
+      "title": "Who We Are",
+      "paragraphs": [
+        {
+          "text": "At Smart Modull Group, we offer a comprehensive state of the art service model to our customers, contractors, and architects. Our customized service begins with the design phase and covers all personalized details until the final completion with a turn- key delivery of the project to our client.",
+          "bold": false
+        }
+      ],
+      "image": "/smart-modull/who-we-are.jpg"
+    },
+    "how": {
+      "title": "How do We Do It",
+      "paragraphs": [
+        {
+          "text": "At Smart Modull Group, we offer interior design solutions for residential, hospitality and commercial projects. Our services range from interior design proposals to the installment of furniture and equipment for kitchens, bathrooms, closets, countertops, façade cladding, flooring, walling, and the final touches that complete the spaces of a project.",
+          "bold": false
+        },
+        {
+          "text": "This is made possible through our skilled professionals and our brands:",
+          "bold": false
+        },
+        {
+          "text": "Design Hof, Neolith, Inter Cuisine, KARE Design, Nolte Küchen and Raumplus.",
+          "bold": true
+        }
+      ],
+      "image": "/smart-modull/how-we-do-it.jpg"
+    },
+    "cultureTitle": "Our SMART Culture",
+    "culture": [
+      {
+        "title": "Client-Oriented Service",
+        "description": "Our clients’ needs are at the heart of our proposals; meeting their requirements is important to guaranteeing effective completion of their projects."
+      },
+      {
+        "title": "Innovation",
+        "description": "We are constantly innovating with the latest interior design trends in order to create intelligent, high quality, and statement solutions for our clients’ spaces."
+      },
+      {
+        "title": "Respect",
+        "description": "Respect ensures transparency. We believe cordial and respectful interactions are key to achieving harmonious working relationships."
+      },
+      {
+        "title": "Professionalism",
+        "description": "We work fully committed, responsibly and earnestly from start to finish in order to achieve the outcome that our clients expect."
+      }
+    ],
+    "brandsTitle": "Our brands",
+    "brandsDescription": "We are constantly innovating with the latest interior design trends in order to create intelligent, high quality, and statement solutions for our clients’ spaces.",
+    "brands": [
+      {
+        "name": "Design HOF",
+        "image": "/smart-modull/design-hof.jpeg",
+        "logo": "/smart-modull/design-hof-logo.png",
+        "paragraphs": [
+          {
+            "text": "Its stores interior concepts are as stylish as their customers. It offers all the best from Germany since it is a compilation of top German brands as one sole supplier. They bring their modern interpretation of high quality German and European furniture design to the metropolitan cities of the world. Offers high-end style with interior ideas that are timeless and include a pure form that represents an alternative for the fast-paced mainstream customers.",
+            "bold": false
+          },
+          {
+            "text": "Take a look https://www.instagram.com/design_hof/",
+            "bold": false,
+            "link": "https://www.instagram.com/design_hof/?hl=es"
+          }
+        ]
+      },
+      {
+        "name": "KARE",
+        "image": "/smart-modull/kare.jpeg",
+        "logo": "/smart-modull/kare-logo.png",
+        "paragraphs": [
+          {
+            "text": "Kare Design is a German franchise renowned internationally for its furniture and accessory pieces. The Kare brand symbolizes furnishing ideas which are unique, non-conformist and authentic – never boring and always inspirational and imaginative. Ever since 1981 the company has been amazing its fans and retail partners worldwide with an incomparable and inexhaustible variety of new furniture, lighting and furnishing accessories that express their extraordinary passion for design.",
+            "bold": false
+          },
+          {
+            "text": "Take a look www.kare-catalog.com",
+            "bold": false,
+            "link": "https://www.kare-catalog.com/"
+          }
+        ]
+      },
+      {
+        "name": "Inter Cuisine",
+        "image": "/smart-modull/inter-cuisine.jpg",
+        "logo": "/smart-modull/inter-cuisine-logo.png",
+        "paragraphs": [
+          {
+            "text": "We are a brand with more than 20 years of experience, dedicated to the personalized and exclusive design and installation of kitchens, bathrooms, closets and functional furniture. We also provide high-tech countertops, as well as advice and delivery of Premium electrical appliances.",
+            "bold": false
+          },
+          {
+            "text": "Take a Look: https://inter-cuisine.com/",
+            "bold": false,
+            "link": "https://inter-cuisine.com/"
+          }
+        ]
+      },
+      {
+        "name": "Nolte Küchen",
+        "image": "/smart-modull/nolte.jpg",
+        "logo": "/smart-modull/nolte-logo.png",
+        "paragraphs": [
+          {
+            "text": "Welcome to the here and now of modern kitchens. Germany’s second-largest kitchen brand. A family-owned business founded in 1958. Nolte kitchens are personalized mixing materials and color schemes while providing great modern functionality. They are as unique as their owners; suiting the room and completely tailored to meet their personal style preferences: classic or modern, matt or high-gloss, small, or large customized kitchens.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "name": "Raumplus",
+        "image": "/smart-modull/raumplus.jpg",
+        "logo": "/smart-modull/raumplus-logo.png",
+        "paragraphs": [
+          {
+            "text": "Founded in Bremen, passionately manufacture sliding doors, room dividers, wardrobe systems, shelves, highboards and sideboards with the highest standards of quality and design. Every piece of furniture is individual and made to measure.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "name": "XL Slabs",
+        "image": "/smart-modull/xl-slabs.jpg",
+        "logo": "/smart-modull/xl-slabs-logo.png",
+        "paragraphs": [
+          {
+            "text": "Sintered stone in high-performance maxi format sheets for coatings. XL Slabs provides total solutions for siding projects. Ideal for countertops, facades, floors, walls and much more.",
+            "bold": false
+          },
+          {
+            "text": "Unlimited quality for commercial and residential projects.",
+            "bold": false
+          },
+          {
+            "text": "Take a Look: https://www.instagram.com/xlslabs_ve/",
+            "bold": false,
+            "link": "https://www.instagram.com/xlslabs_ve/"
+          }
+        ]
+      },
+      {
+        "name": "Neolith",
+        "image": "/smart-modull/neolith.jpeg",
+        "logo": "/smart-modull/neolith-logo.png",
+        "paragraphs": [
+          {
+            "text": "Neolith is sintered stone with physical and mechanical characteristics without precedent in the construction and design industry. Ideally suited for countless applications in interior and exterior commercial and residential use: countertops, flooring, bathrooms, paneling, cladding, facades and others. Neolith is scratch, stain, heat and fire-resistant as well as ideal for food processing.",
+            "bold": false
+          }
+        ]
+      }
+    ],
+    "projects": {
+      "title": "Projects",
+      "subtitle": "The Best Solutions for you and your customers",
+      "image": "/smart-modull/projects.jpg",
+      "paragraphs": [
+        {
+          "text": "With more than 20 years of design and installation experience, we offer you and your customers the best solutions for your projects while employing high European quality standards and our expertise in Interior Design.",
+          "bold": false
+        },
+        {
+          "text": "You may consult with our experts for any inquiries you might have.",
+          "bold": true
+        }
+      ],
+      "button": "See our projects"
+    },
+    "storesTitle": "Our Stores",
+    "stores": [
+      {
+        "name": "Design HOF",
+        "logo": "/smart-modull/design-hof-store-logo.png",
+        "paragraphs": [
+          {
+            "text": "Av. Orinoco de las Mercedes, Caracas.",
+            "bold": false
+          },
+          {
+            "text": "@design_hof",
+            "bold": false,
+            "link": "https://www.instagram.com/design_hof/"
+          }
+        ]
+      },
+      {
+        "name": "KARE",
+        "logo": "/smart-modull/kare-store-logo.png",
+        "paragraphs": [
+          {
+            "text": "Av. Orinoco de Las Mercedes, Caracas.",
+            "bold": false
+          },
+          {
+            "text": "www.kare-venezuela.com",
+            "bold": false,
+            "link": "https://www.kare-venezuela.com"
+          },
+          {
+            "text": "www.kare-catalog.com",
+            "bold": false,
+            "link": "https://www.kare-catalog.com"
+          },
+          {
+            "text": "@kare_venezuela",
+            "bold": false,
+            "link": "https://www.instagram.com/kare_venezuela/"
+          }
+        ]
+      },
+      {
+        "name": "KARE Outlet",
+        "logo": "/smart-modull/kare-outlet-logo.png",
+        "paragraphs": [
+          {
+            "text": "Centro Comercial Casa Mall",
+            "bold": false
+          },
+          {
+            "text": "Av. Ppal. de Los Naranjos, Caracas.",
+            "bold": false
+          },
+          {
+            "text": "www.kare-outletve.com",
+            "bold": false,
+            "link": "https://www.kare-outletve.com"
+          },
+          {
+            "text": "@kareoutlet_ve",
+            "bold": false,
+            "link": "https://www.instagram.com/kareoutlet_ve/"
+          }
+        ]
+      }
+    ]
+  },
+  "es": {
+    "language": "es",
+    "title": "Soluciones Integrales y Completas para el Espacio",
+    "switchLabel": "Ver esta página en Inglés",
+    "switchHref": "/smart-modull",
+    "who": {
+      "title": "Quiénes Somos",
+      "paragraphs": [
+        {
+          "text": "En Smart Modull Group, ofrecemos un modelo de servicio integral de última tecnología a nuestros clientes, contratistas y arquitectos. Nuestro servicio personalizado comienza en la fase de diseño y abarca todos los detalles personalizados hasta la finalización total, con la entrega llave en mano del proyecto a nuestro cliente.",
+          "bold": false
+        }
+      ],
+      "image": "/smart-modull/who-we-are.jpg"
+    },
+    "how": {
+      "title": "Cómo lo Hacemos",
+      "paragraphs": [
+        {
+          "text": "En Smart Modull Group, ofrecemos soluciones de diseño de interiores para proyectos residenciales, hoteleros y comerciales. Nuestros servicios van desde propuestas de diseño de interiores hasta la instalación de muebles y equipos para cocinas, baños, closets, encimeras, revestimiento de fachadas, pisos, paredes y los toques finales que completan los espacios de un proyecto.",
+          "bold": false
+        },
+        {
+          "text": "Esto es posible gracias a nuestros profesionales capacitados y nuestras marcas:",
+          "bold": false
+        },
+        {
+          "text": "Design Hof, Neolith, Inter Cuisine, KARE Design, Nolte Küchen y Raumplus.",
+          "bold": true
+        }
+      ],
+      "image": "/smart-modull/how-we-do-it.jpg"
+    },
+    "cultureTitle": "Nuestra Cultura SMART",
+    "culture": [
+      {
+        "title": "Servicio Orientado al Cliente",
+        "description": "Las necesidades de nuestros clientes están en el corazón de nuestras propuestas; satisfacer sus requisitos es fundamental para garantizar la finalización efectiva de sus proyectos."
+      },
+      {
+        "title": "Innovación",
+        "description": "Estamos constantemente innovando con las últimas tendencias en diseño de interiores para crear soluciones inteligentes, de alta calidad y destacadas para los espacios de nuestros clientes."
+      },
+      {
+        "title": "Respeto",
+        "description": "El respeto garantiza la transparencia. Creemos que las interacciones cordiales y respetuosas son clave para lograr relaciones laborales armoniosas."
+      },
+      {
+        "title": "Profesionalismo",
+        "description": "Trabajamos con pleno compromiso, responsabilidad y dedicación de principio a fin para lograr el resultado que nuestros clientes esperan."
+      }
+    ],
+    "brandsTitle": "Nuestras marcas",
+    "brandsDescription": "Estamos constantemente innovando con las últimas tendencias en diseño de interiores para crear soluciones inteligentes, de alta calidad y destacadas para los espacios de nuestros clientes.",
+    "brands": [
+      {
+        "name": "Design HOF",
+        "image": "/smart-modull/design-hof.jpeg",
+        "logo": "/smart-modull/design-hof-logo.png",
+        "paragraphs": [
+          {
+            "text": "Sus conceptos de interiores para tiendas son tan elegantes como sus clientes. Ofrece lo mejor de Alemania, ya que es una recopilación de las principales marcas alemanas como un único proveedor. Traen su interpretación moderna del diseño de muebles alemán y europeo de alta calidad a las ciudades metropolitanas del mundo. Ofrecen un estilo de alta gama con ideas de interiores que son atemporales e incluyen una forma pura que representa una alternativa para los clientes del consumo masivo y acelerado.",
+            "bold": false
+          },
+          {
+            "text": "Echa un vistazo: https://www.instagram.com/design_hof/",
+            "bold": false,
+            "link": "https://www.instagram.com/design_hof/"
+          }
+        ]
+      },
+      {
+        "name": "KARE",
+        "image": "/smart-modull/kare.jpeg",
+        "logo": "/smart-modull/kare-logo.png",
+        "paragraphs": [
+          {
+            "text": "Kare Design es una franquicia alemana reconocida internacionalmente por sus muebles y piezas decorativas. La marca Kare simboliza ideas de mobiliario únicas, no conformistas y auténticas, nunca aburridas y siempre inspiradoras e imaginativas. Desde 1981, la empresa ha asombrado a sus fanáticos y socios comerciales en todo el mundo con una variedad incomparable e inagotable de nuevos muebles, iluminación y accesorios de decoración que expresan su extraordinaria pasión por el diseño.",
+            "bold": false
+          },
+          {
+            "text": "Echa un vistazo: www.kare-catalog.com",
+            "bold": false,
+            "link": "https://www.kare-catalog.com/"
+          }
+        ]
+      },
+      {
+        "name": "Inter Cuisine",
+        "image": "/smart-modull/inter-cuisine.jpg",
+        "logo": "/smart-modull/inter-cuisine-logo.png",
+        "paragraphs": [
+          {
+            "text": "Somos una marca con más de 20 años de experiencia, dedicada al diseño e instalación personalizada y exclusiva de cocinas, baños, closets y muebles funcionales. También ofrecemos encimeras de alta tecnología, así como asesoría y entrega de electrodomésticos Premium.",
+            "bold": false
+          },
+          {
+            "text": "Echa un vistazo: https://inter-cuisine.com/",
+            "bold": false,
+            "link": "https://inter-cuisine.com/"
+          }
+        ]
+      },
+      {
+        "name": "Nolte Küchen",
+        "image": "/smart-modull/nolte.jpg",
+        "logo": "/smart-modull/nolte-logo.png",
+        "paragraphs": [
+          {
+            "text": "Bienvenidos al aquí y ahora de las cocinas modernas. La segunda marca de cocinas más grande de Alemania. Un negocio familiar fundado en 1958. Las cocinas Nolte son personalizadas, combinando materiales y esquemas de colores mientras ofrecen una gran funcionalidad moderna. Son tan únicas como sus propietarios, adaptándose al espacio y completamente diseñadas para satisfacer sus preferencias de estilo personal: clásicas o modernas, mate o brillo, cocinas pequeñas o grandes a medida.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "name": "Raumplus",
+        "image": "/smart-modull/raumplus.jpg",
+        "logo": "/smart-modull/raumplus-logo.png",
+        "paragraphs": [
+          {
+            "text": "Fundada en Bremen, fabrican con pasión puertas correderas, divisores de habitaciones, sistemas de armarios, estanterías, aparadores y consolas con los más altos estándares de calidad y diseño. Cada pieza de mobiliario es individual y hecha a medida.",
+            "bold": false
+          }
+        ]
+      },
+      {
+        "name": "XL Slabs",
+        "image": "/smart-modull/xl-slabs.jpg",
+        "logo": "/smart-modull/xl-slabs-logo.png",
+        "paragraphs": [
+          {
+            "text": "Piedra sinterizada en láminas de gran formato de alto rendimiento para recubrimientos. XL Slabs ofrece soluciones completas para proyectos de revestimiento. Ideal para encimeras, fachadas, pisos, paredes y mucho más.",
+            "bold": false
+          },
+          {
+            "text": "Calidad ilimitada para proyectos comerciales y residenciales.",
+            "bold": false
+          },
+          {
+            "text": "Echa un vistazo: https://www.instagram.com/xlslabs_ve/",
+            "bold": false,
+            "link": "https://www.instagram.com/xlslabs_ve/"
+          }
+        ]
+      },
+      {
+        "name": "Neolith",
+        "image": "/smart-modull/neolith.jpeg",
+        "logo": "/smart-modull/neolith-logo.png",
+        "paragraphs": [
+          {
+            "text": "Neolith es piedra sinterizada con características físicas y mecánicas sin precedentes en la industria de la construcción y el diseño. Es ideal para innumerables aplicaciones en uso comercial y residencial, tanto en interiores como exteriores: encimeras, pisos, baños, paneles, revestimientos, fachadas y más. Neolith es resistente a arañazos, manchas, calor y fuego, además de ser ideal para el procesamiento de alimentos.",
+            "bold": false
+          }
+        ]
+      }
+    ],
+    "projects": {
+      "title": "Proyectos",
+      "subtitle": "Las mejores soluciones para ti y tus clientes.",
+      "image": "/smart-modull/projects.jpg",
+      "paragraphs": [
+        {
+          "text": "Con más de 20 años de experiencia en diseño e instalación, te ofrecemos a ti y a tus clientes las mejores soluciones para tus proyectos, empleando altos estándares de calidad europeos y nuestra experiencia en diseño de interiores.",
+          "bold": false
+        },
+        {
+          "text": "Puedes consultar con nuestros expertos para cualquier duda que puedas tener.",
+          "bold": true
+        }
+      ],
+      "button": "Ver nuestros proyectos"
+    },
+    "storesTitle": "Nuestras Tiendas",
+    "stores": [
+      {
+        "name": "Design HOF",
+        "logo": "/smart-modull/design-hof-store-logo.png",
+        "paragraphs": [
+          {
+            "text": "Av. Orinoco de las Mercedes, Caracas.",
+            "bold": false
+          },
+          {
+            "text": "@design_hof",
+            "bold": false,
+            "link": "https://www.instagram.com/design_hof/"
+          }
+        ]
+      },
+      {
+        "name": "KARE",
+        "logo": "/smart-modull/kare-store-logo.png",
+        "paragraphs": [
+          {
+            "text": "Av. Orinoco de Las Mercedes, Caracas.",
+            "bold": false
+          },
+          {
+            "text": "www.kare-venezuela.com",
+            "bold": false,
+            "link": "https://www.kare-venezuela.com"
+          },
+          {
+            "text": "www.kare-catalog.com",
+            "bold": false,
+            "link": "https://www.kare-catalog.com"
+          },
+          {
+            "text": "@kare_venezuela",
+            "bold": false,
+            "link": "https://www.instagram.com/kare_venezuela/"
+          }
+        ]
+      },
+      {
+        "name": "KARE Outlet",
+        "logo": "/smart-modull/kare-outlet-logo.png",
+        "paragraphs": [
+          {
+            "text": "Centro Comercial Casa Mall",
+            "bold": false
+          },
+          {
+            "text": "Av. Ppal. de Los Naranjos, Caracas.",
+            "bold": false
+          },
+          {
+            "text": "www.kare-outletve.com",
+            "bold": false,
+            "link": "https://www.kare-outletve.com"
+          },
+          {
+            "text": "@kareoutlet_ve",
+            "bold": false,
+            "link": "https://www.instagram.com/kareoutlet_ve/"
+          }
+        ]
+      }
+    ]
+  }
+}

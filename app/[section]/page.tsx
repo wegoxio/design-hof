@@ -2,7 +2,6 @@ import { notFound } from "next/navigation";
 
 const sections: Record<string, string> = {
   contacto: "Contacto",
-  "smart-modull": "Smart Modull",
   cuenta: "Mi cuenta",
 };
 
