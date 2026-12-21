@@ -1,15 +1,15 @@
 import type { Brand } from "../types/brands";
+import { brandDescriptions } from "./brand-descriptions";
 
 const brand = (id: string, name: string, country: string): Brand => ({
   id,
   name,
   country,
   logoUrl: `/brands/logos/brand-${id}.svg`,
-  href: `/nuestras-marcas/${id}`,
+  description: brandDescriptions[id],
 });
 
 export const brands: Brand[] = [
-  brand("bolia", "Bolia", "Dinamarca"),
   brand("bolia", "Bolia", "Dinamarca"),
   brand("rolf-benz", "Rolf Benz", "Alemania"),
   brand("freistil", "Freistil Rolf Benz", "Alemania"),
