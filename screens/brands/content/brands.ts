@@ -10,6 +10,13 @@ const brand = (id: string, name: string, country: string): Brand => ({
 });
 
 export const brands: Brand[] = [
+  {
+    id: "h1",
+    name: "H1",
+    country: "",
+    logoUrl: "/brands/logos/brand-h1.png",
+    description: brandDescriptions.h1,
+  },
   brand("bolia", "Bolia", "Dinamarca"),
   brand("rolf-benz", "Rolf Benz", "Alemania"),
   brand("freistil", "Freistil Rolf Benz", "Alemania"),

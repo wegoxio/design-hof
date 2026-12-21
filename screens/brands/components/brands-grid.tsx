@@ -21,7 +21,7 @@ export function BrandsGrid({ brands }: { brands: Brand[] }) {
             type="button"
             onClick={() => setSelectedBrand(item)}
             aria-haspopup="dialog"
-            aria-label={`${item.name}, ${item.country}`}
+            aria-label={[item.name, item.country].filter(Boolean).join(", ")}
             className={`group relative flex aspect-[1.12/1] cursor-pointer items-center justify-center overflow-hidden border-r border-b border-black/[.065] bg-[#f7f7f5] transition-[opacity,transform,background-color] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:bg-white focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-[-4px] focus-visible:outline-black motion-reduce:transition-none max-[600px]:aspect-square ${isInView ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"}`}
             style={{ transitionDelay: isInView ? `${Math.min(index * 35, 420)}ms` : "0ms" }}
           >

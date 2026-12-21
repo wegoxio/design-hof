@@ -1,5 +1,9 @@
 // Copy supplied by DesignHof, keyed to the existing logo identifiers.
 export const brandDescriptions: Record<string, string[]> = {
+  h1: [
+    "una selección de mobiliario que traslada nuestra identidad a una propuesta más cercana y competitiva.",
+    "Una línea creada para quienes buscan el verdadero diseño nórdico y atemporal, que se adapta con fluidez a proyectos residenciales y corporativos de gran y pequeña escala.",
+  ],
   bolia: [
     "Nuevo diseño escandinavo.",
     "Inspirado en la naturaleza vivaz que nos rodea con sus estaciones cambiantes, colores tranquilos, detalles cautivadores y materiales duraderos.",
