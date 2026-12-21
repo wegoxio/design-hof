@@ -142,7 +142,7 @@ export function PromotionalPopup({ content }: PromotionalPopupProps) {
           </div>
         </div>
 
-        <div className="flex min-h-[454px] flex-col items-center justify-center px-[52px] py-12 text-center max-[740px]:min-h-0 max-[740px]:px-6 max-[740px]:py-9">
+        <div className="@container flex min-w-0 min-h-[454px] flex-col items-center justify-center px-7 py-12 text-center max-[740px]:min-h-0 max-[740px]:px-5 max-[740px]:py-9">
           <div className="mb-8 flex items-center gap-6 max-[740px]:mb-5 max-[740px]:gap-4">
             <Image
               className="size-14 max-[740px]:size-11"
@@ -167,13 +167,13 @@ export function PromotionalPopup({ content }: PromotionalPopupProps) {
 
           <h2
             id="h1-popup-title"
-            className="max-w-[330px] text-[29px] leading-[1.18] font-medium tracking-[-1px] max-[740px]:text-[25px]"
+            className="whitespace-nowrap text-[clamp(16px,6.4cqi,29px)] leading-[1.18] font-medium tracking-[-0.6px]"
           >
             {content.title}
           </h2>
           <p
             id="h1-popup-description"
-            className="mt-5 max-w-[300px] text-[15px] leading-[1.65] font-medium text-[#92928d] max-[740px]:mt-3 max-[740px]:text-[13px]"
+            className="mt-5 whitespace-nowrap text-[clamp(10px,3.55cqi,15px)] leading-[1.65] font-medium text-[#73736e] max-[740px]:mt-3"
           >
             {content.description}
           </p>

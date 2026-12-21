@@ -8,7 +8,7 @@ export function ProductCard({ product, variant = "general" }: { product: Catalog
   const status = product.tags.includes("new")
     ? { label: "New In", className: "bg-[#111] text-white" }
     : product.tags.includes("special")
-      ? { label: "Special Price", className: "bg-h1 text-black" }
+      ? { label: "Special Prices", className: "bg-[#edece7] text-[#222]" }
       : null;
   const isH1 = variant === "h1" || product.tags.includes("h1");
   const detailPath = `/mobiliario/${product.slug}${variant === "h1" ? "?catalogo=h1" : variant === "merchandising" ? "?catalogo=merchandising" : variant === "collection" ? "?catalogo=collection" : ""}`;
