@@ -263,6 +263,7 @@ export const projectsContent: ProjectsContent = {
   introduction: {
     eyebrow: "Portafolio",
     title: "Explora nuestros proyectos.",
+    description: "En Design HOF trabajamos junto a arquitectos, constructoras y clientes finales para garantizar que cada pieza encuentre su lugar perfecto. Nuestro equipo de diseño acompaña cada proyecto desde la primera visita hasta la entrega final.",
     projects: projectsList,
   },
   serviceOverview: {
