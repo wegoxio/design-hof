@@ -1,10 +1,11 @@
+import { catalogEnabled, getStoreNavigation, sectionPath } from "@/services/catalog/bridge";
 ﻿import type { Metadata } from "next";
 import { Montserrat } from "next/font/google";
 import { Suspense } from "react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/footer/site-footer";
 import { getHeaderMerchandisingLinks } from "@/services/cataloguer/catalog";
-import { CataloguerRequestError } from "@/services/cataloguer/client";
+
 import { WhatsAppFloatingButton } from "@/components/whatsapp-floating-button";
 import "./globals.css";
 
@@ -43,11 +44,13 @@ export const metadata: Metadata = {
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
+  let catalogLinks: {label:string;href:string}[] | undefined = catalogEnabled() ? [] : undefined;
   let merchandisingLinks = [] as Awaited<ReturnType<typeof getHeaderMerchandisingLinks>>;
   try {
     merchandisingLinks = await getHeaderMerchandisingLinks();
+    if(catalogEnabled()) catalogLinks=(await getStoreNavigation()).map(e=>({label:e.name,href:sectionPath(e.slug)}));
   } catch (error) {
-    if (!(error instanceof CataloguerRequestError)) throw error;
+
     console.error("Cataloguer unavailable while loading header categories", error);
   }
   return (
@@ -57,7 +60,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="m-0 flex min-h-full min-w-80 flex-col bg-[#f5f5f3] text-[#1d1d1b]">
         <Suspense fallback={<div className="h-[80px] border-b border-black/8 bg-white max-[930px]:h-[76px]" />}>
-          <SiteHeader merchandisingLinks={merchandisingLinks} />
+          <SiteHeader merchandisingLinks={merchandisingLinks} catalogLinks={catalogLinks} />
         </Suspense>
         <main className="flex-1">{children}</main>
         <WhatsAppFloatingButton />

@@ -29,6 +29,7 @@ export type ProductVariation = {
 };
 
 export type CatalogCategory = {
+  productCount?: number;
   id: string;
   name: string;
   imageUrl: string;

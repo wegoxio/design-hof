@@ -31,7 +31,7 @@ export async function GET(request: Request) {
         id: product.id,
         name: product.name,
         slug: product.slug,
-        price: product.price > 0 ? product.price : null,
+        price: (product.salePrice ?? product.price) > 0 ? product.price : null,
         salePrice: product.salePrice && product.salePrice > 0 ? product.salePrice : null,
         imageUrl: product.primaryImage?.url || product.images[0]?.url || null,
         imageAlt: product.primaryImage?.altText || product.name,

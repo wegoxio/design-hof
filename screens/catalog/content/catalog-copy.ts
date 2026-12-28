@@ -19,9 +19,9 @@ const collectionCopy: Record<string, CatalogCopy> = {
     heroImage: '/catalog/hero/catalog-hero-01.png',
   },
   'mobiliario-special-prices': {
-    eyebrow: 'Design HOF · Selección especial',
+    eyebrow: 'Design HOF',
     title: 'Special Prices',
-    description: 'Piezas seleccionadas disponibles con condiciones especiales.',
+    description: 'Descubre una selección de mobiliario con entrega inmediata y precios especiales.',
     heroImage: '/catalog/hero/catalog-hero-01.png',
   },
   collection: {

@@ -1,4 +1,5 @@
 import "server-only";
+import { catalogBridge, catalogEnabled, CatalogRequestError } from "@/services/catalog/bridge";
 
 type QueryValue = string | number | boolean | undefined;
 
@@ -23,6 +24,10 @@ function config() {
 }
 
 export async function cataloguerFetch<T>(path: string, query: Record<string, QueryValue> = {}): Promise<T> {
+  if (catalogEnabled()) {
+    try { return await catalogBridge<T>(path, query); }
+    catch (error) { if (error instanceof CatalogRequestError) throw new CataloguerRequestError(error.message, error.status); throw error; }
+  }
   const { baseUrl, apiKey } = config();
   const url = new URL(`${baseUrl}/public/${path.replace(/^\//, "")}`);
   for (const [key, value] of Object.entries(query)) {

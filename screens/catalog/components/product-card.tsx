@@ -1,24 +1,26 @@
 import Image from "next/image";
+import { CatalogImage } from "@/components/catalog-image";
 import Link from "next/link";
 import { productWhatsAppUrl } from "@/services/whatsapp";
 import { formatUsd } from "@/services/money";
 import type { CatalogProduct, CatalogVariant } from "../types/catalog";
 
-export function ProductCard({ product, variant = "general" }: { product: CatalogProduct; variant?: CatalogVariant }) {
+export function ProductCard({ product, variant = "general", returnTo }: { product: CatalogProduct; variant?: CatalogVariant; returnTo?: string }) {
   const status = product.tags.includes("new")
     ? { label: "New In", className: "bg-[#111] text-white" }
     : product.tags.includes("special")
-      ? { label: "Special Prices", className: "bg-[#edece7] text-[#222]" }
+      ? { label: "Special Prices", className: "bg-[#474A51] text-white" }
       : null;
   const isH1 = variant === "h1" || product.tags.includes("h1");
-  const detailPath = `/mobiliario/${product.slug}${variant === "h1" ? "?catalogo=h1" : variant === "merchandising" ? "?catalogo=merchandising" : variant === "collection" ? "?catalogo=collection" : ""}`;
+  let detailPath = `/mobiliario/${product.slug}${variant === "h1" ? "?catalogo=h1" : variant === "merchandising" ? "?catalogo=merchandising" : variant === "collection" ? "?catalogo=collection" : ""}`;
+  if(returnTo) detailPath += (detailPath.includes("?")?"&":"?")+"returnTo="+encodeURIComponent(returnTo);
   const whatsappUrl = productWhatsAppUrl(product.name, detailPath);
 
   return (
     <article className="group min-w-0 opacity-100 transition-[opacity,transform] duration-700 starting:translate-y-6 starting:opacity-0">
       <Link href={detailPath} className="block text-inherit no-underline">
         <div className="relative aspect-[4/3] overflow-hidden bg-[#f5f5f2] shadow-[0_0_0_rgba(0,0,0,0)] transition-[background-color,box-shadow] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:bg-[#efefeb] group-hover:shadow-[0_20px_55px_rgba(0,0,0,0.06)]">
-          <Image unoptimized className={`${product.imageDisplayMode === "cover" ? "object-cover" : "object-contain p-[5%]"} transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.015]`} src={product.imageUrl} alt={product.name} fill sizes="(max-width: 450px) 92vw, (max-width: 650px) 46vw, (max-width: 1000px) 31vw, 330px" />
+          <CatalogImage unoptimized className={`${product.imageDisplayMode === "cover" ? "object-cover" : "object-contain p-[5%]"} transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.015]`} src={product.imageUrl} alt={product.name} fill sizes="(max-width: 450px) 92vw, (max-width: 650px) 46vw, (max-width: 1000px) 31vw, 330px" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/12 via-transparent to-transparent opacity-0 transition-opacity duration-700 group-hover:opacity-100" aria-hidden="true" />
           <span className="absolute right-4 bottom-4 translate-y-2 text-[8px] font-medium tracking-[2px] text-white uppercase opacity-0 transition-[opacity,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:translate-y-0 group-hover:opacity-100">Ver detalle →</span>
           {status && <span className={`absolute top-3 left-3 px-2.5 py-1.5 text-[7px] font-bold tracking-[.8px] uppercase shadow-[0_4px_14px_rgba(0,0,0,.08)] transition-transform duration-500 group-hover:-translate-y-px ${status.className}`}>{status.label}</span>}

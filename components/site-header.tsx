@@ -1,6 +1,7 @@
-﻿"use client";
+"use client";
 
 import Image from "next/image";
+import { CatalogImage } from "@/components/catalog-image";
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -70,11 +71,11 @@ function ProductSearch({ onClose }: { onClose: () => void }) {
         const salePrice = product.salePrice !== null && product.salePrice > 0 ? product.salePrice : null;
         const effectivePrice = salePrice ?? regularPrice;
         const hasSale = salePrice !== null && regularPrice !== null && regularPrice > salePrice;
-        return <Link key={product.id} href={`/mobiliario/${product.slug}`} onClick={onClose} className="flex items-center gap-3 px-2 py-2 no-underline hover:bg-[#f5f5f2]"><span className="relative size-12 shrink-0 overflow-hidden bg-[#f3f3f0]">{product.imageUrl && <Image src={product.imageUrl} alt={product.imageAlt} fill sizes="48px" className="object-contain" />}</span><span className="min-w-0 flex-1"><span className="block truncate text-sm text-black">{product.name}</span><span className="mt-0.5 flex items-center gap-2 text-xs text-black/60"><span>{effectivePrice !== null ? formatUsd(effectivePrice) : "Consultar precio por WhatsApp"}</span>{hasSale && <span className="text-black/35 line-through">{formatUsd(regularPrice)}</span>}</span></span></Link>;
+        return <Link key={product.id} href={`/mobiliario/${product.slug}`} onClick={onClose} className="flex items-center gap-3 px-2 py-2 no-underline hover:bg-[#f5f5f2]"><span className="relative size-12 shrink-0 overflow-hidden bg-[#f3f3f0]">{<CatalogImage compact src={product.imageUrl} alt={product.imageAlt} fill sizes="48px" className="object-contain" />}</span><span className="min-w-0 flex-1"><span className="block truncate text-sm text-black">{product.name}</span><span className="mt-0.5 flex items-center gap-2 text-xs text-black/60"><span>{effectivePrice !== null ? formatUsd(effectivePrice) : "Consultar precio por WhatsApp"}</span>{hasSale && <span className="text-black/35 line-through">{formatUsd(regularPrice)}</span>}</span></span></Link>;
       })}</div></>}</div>}</div></div>;
 }
 
-export function SiteHeader({ merchandisingLinks }: { merchandisingLinks: HeaderMerchandisingLink[] }) {
+export function SiteHeader({ merchandisingLinks, catalogLinks }: { merchandisingLinks: HeaderMerchandisingLink[]; catalogLinks?: {label:string;href:string}[] }) {
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const [isOpen, setIsOpen] = useState(false);
@@ -101,7 +102,7 @@ export function SiteHeader({ merchandisingLinks }: { merchandisingLinks: HeaderM
 
   const seasonalLink = merchandisingLinks.find((link) => link.kind === "new" || link.kind === "coming");
   const specialLink = merchandisingLinks.find((link) => link.kind === "special");
-  const primaryNavigation = [
+  const primaryNavigation = catalogLinks ? [...catalogLinks, {label:"Proyectos",href:"/proyectos"}] : [
     ...(seasonalLink ? [seasonalLink] : []),
     { label: "Mobiliario", href: "/mobiliario" },
     { label: "Mobiliario H1", href: "/mobiliario-h1" },

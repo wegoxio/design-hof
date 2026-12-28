@@ -82,7 +82,7 @@ export function ProductsCatalog({ products, state, variant, unavailable = false 
       </div>
       <div className="px-[clamp(22px,4vw,56px)] py-[clamp(48px,6vw,88px)]">
         <div key={datasetKey} className="mx-auto grid max-w-[1440px] grid-cols-4 gap-x-[clamp(18px,2.2vw,34px)] gap-y-[clamp(48px,5vw,76px)] max-[1050px]:grid-cols-3 max-[720px]:grid-cols-2 max-[460px]:grid-cols-1">
-          {visibleProducts.map((product) => <ProductCard product={product} variant={variant} key={product.id} />)}
+          {visibleProducts.map((product) => <ProductCard product={product} variant={variant} returnTo={pathname+(searchParams.size?"?"+searchParams.toString():"")} key={product.id} />)}
         </div>
         {unavailable ? <CatalogUnavailableNotice compact /> : visibleProducts.length === 0 && <p className="py-24 text-center text-[13px] font-normal text-black/40">No hay productos disponibles para este filtro.</p>}
         <div ref={sentinelRef} className="flex min-h-28 items-center justify-center pt-14" aria-live="polite">

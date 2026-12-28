@@ -7,8 +7,17 @@ function FooterLinks({ title, links }: { title: string; links: FooterLink[] }) {
   return (
     <div>
       <h2 className="mb-8 text-[11px] font-bold tracking-[1.2px] text-white/25 uppercase max-[767px]:mb-5">{title}</h2>
-      <ul className="space-y-[18px]">
-        {links.map((link) => <li key={link.href}><Link className="text-[13px] font-normal text-white/36 no-underline transition-[color,transform] duration-400 hover:translate-x-1 hover:text-white/85" href={link.href}>{link.label}</Link></li>)}
+      <ul className="flex flex-col gap-[18px]">
+        {links.map((link) => (
+          <li className="flex min-h-5 items-center" key={link.href}>
+            <Link
+              className="inline-flex items-center text-[13px] leading-5 font-normal text-white/36 no-underline transition-[color,transform] duration-400 hover:translate-x-1 hover:text-white/85"
+              href={link.href}
+            >
+              {link.label}
+            </Link>
+          </li>
+        ))}
       </ul>
     </div>
   );
@@ -25,7 +34,7 @@ export function SiteFooter({ merchandisingLinks }: { merchandisingLinks: HeaderM
     ...(seasonalLink ? [{ label: seasonalLink.label, href: seasonalLink.href }] : []),
     { label: "Mobiliario", href: "/mobiliario" },
     { label: "Mobiliario H1", href: "/mobiliario-h1" },
-    ...(specialLink ? [{ label: specialLink.label, href: specialLink.href }] : []),
+    ...(specialLink ? [{ label: "Special Prices", href: specialLink.href }] : []),
   ];
   return (
     <footer className="mt-auto bg-[#090909] px-[clamp(28px,4vw,58px)] pt-[88px] pb-10 text-white max-[767px]:pt-14">

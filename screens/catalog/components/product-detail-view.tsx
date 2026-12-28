@@ -1,6 +1,7 @@
-﻿"use client";
+"use client";
+import { useSearchParams } from "next/navigation";
 
-import Image from "next/image";
+import { CatalogImage } from "@/components/catalog-image";
 import Link from "next/link";
 import { useState } from "react";
 import type {
@@ -23,6 +24,9 @@ export function ProductDetailView({
   related: CatalogProduct[];
   variant: CatalogVariant;
 }) {
+  const query=useSearchParams();
+  const requestedReturn=query.get('returnTo');
+  const returnTo=requestedReturn && /^\/(?:coleccion|mobiliario|mobiliario-h1|new-in|special-prices|catalogo\/[a-z0-9-]+)(?:\?[^#]*)?$/.test(requestedReturn) ? requestedReturn : variant==='h1'?'/mobiliario-h1':'/coleccion';
   const [activeImage, setActiveImage] = useState(0);
   const [selectedColor, setSelectedColor] = useState(
     product.colors[0]?.id ?? "",
@@ -112,7 +116,7 @@ export function ProductDetailView({
         <span>/</span>
         <Link
           className="transition-colors duration-300 hover:text-black"
-          href={variant === "h1" ? "/mobiliario-h1" : "/mobiliario"}
+          href={returnTo}
         >
           {variant === "h1"
             ? "Mobiliario H1"
@@ -135,10 +139,10 @@ export function ProductDetailView({
                 aria-label={`Ver imagen ${index + 1}`}
                 className={`relative aspect-square w-full overflow-hidden border bg-[#f3f3f0] transition-[border-color,transform,opacity] duration-500 hover:-translate-y-0.5 max-[600px]:w-16 ${activeImage === index ? "border-black opacity-100" : "border-black/10 opacity-55"}`}
               >
-                <Image
+                <CatalogImage
                   unoptimized
                   src={image.src}
-                  alt=""
+                  compact alt=""
                   fill
                   sizes="72px"
                   className={
@@ -152,7 +156,7 @@ export function ProductDetailView({
           </div>
           <div className="relative aspect-[.79] min-h-[520px] overflow-hidden bg-[#ececea] max-[600px]:min-h-[420px]">
             {gallery.map((image, index) => (
-              <Image
+              <CatalogImage
                 unoptimized
                 key={`${image.src}-main-${index}`}
                 src={image.src}

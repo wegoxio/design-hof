@@ -1,3 +1,9 @@
+# DesignHof
+
+Para trabajar en la integración de Proyectos con Catalog, empezar por
+[la guía de entrega y arranque local](docs/ENTREGA_PROYECTOS.md).
+Incluye el exportador del contenido actual y el enlace a los requisitos completos.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started

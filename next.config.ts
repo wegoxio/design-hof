@@ -10,8 +10,11 @@ const nextConfig: NextConfig = {
       permanent: true,
     }));
   },
+  ...(process.env.DEPLOY_TARGET === "standalone" ? { output: "standalone" as const } : {}),
   images: {
+    unoptimized: process.env.NODE_ENV === "development" && Boolean(process.env.CATALOG_API_URL),
     remotePatterns: [
+      ...(process.env.CATALOG_API_URL ? [{ protocol: new URL(process.env.CATALOG_API_URL).protocol.replace(":", "") as "http" | "https", hostname: new URL(process.env.CATALOG_API_URL).hostname, port: new URL(process.env.CATALOG_API_URL).port, pathname: "/static/product-images/**" }] : []),
       { protocol: "https", hostname: "cataloguer-products-bucket.s3.eu-north-1.amazonaws.com" },
       { protocol: "https", hostname: "cataloguer-products-bucket.s3.amazonaws.com" },
     ],

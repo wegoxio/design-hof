@@ -1,3 +1,4 @@
+import { catalogEnabled, getStoreNavigation, getSectionProducts, sectionPath } from "@/services/catalog/bridge";
 import "server-only";
 import type { CatalogCategory, CatalogProduct, CatalogVariant, ProductDetail } from "@/screens/catalog/types/catalog";
 import type { ProductCategory, RoomCategory } from "@/screens/home/types/category";
@@ -25,6 +26,15 @@ export type CatalogProductPageOptions = {
 
 export async function getCatalogProductPage(variant: CatalogVariant, options: CatalogProductPageOptions) {
   const sort = options.sort ?? 'featured';
+  if(catalogEnabled()) {
+    const section = options.categorySlug === 'collection' ? 'coleccion' : options.categorySlug === 'mobiliario-special-prices' ? 'special-prices' : options.categorySlug ?? (variant === 'h1' ? 'mobiliario-h1' : variant === 'collection' ? 'coleccion' : 'mobiliario');
+    const entry=(await getStoreNavigation()).find(e=>e.slug===section);
+    if(!entry) throw new Error('Sección de catálogo no disponible.');
+    const selected=options.group ? entry.filters.find(f=>f.id===options.group||f.slug===options.group) : undefined;
+    if(options.group&&!selected) return {items:[],total:0,page:1,totalPages:0};
+    const response=await getSectionProducts(section,{page:options.page,limit:options.limit,filterCategoryId:selected?.id,sortBy:sort==='featured'?'displayOrder':'price',sortOrder:sort==='price-desc'?'DESC':'ASC'});
+    return {items:response.items.map(toCatalogProduct),total:response.total,page:response.page,totalPages:response.totalPages};
+  }
   const isInventoryChannel = variant === 'general' || variant === 'h1';
   // Keep the legacy `filtro=special` URL working, but make its meaning match
   // the storefront badge: explicit membership in the merchandising category.
@@ -74,6 +84,7 @@ export async function getCatalogProductPage(variant: CatalogVariant, options: Ca
  * defensively if both seasonal categories are accidentally published at once.
  */
 export async function getHeaderMerchandisingLinks(): Promise<HeaderMerchandisingLink[]> {
+  if(catalogEnabled()) return (await getStoreNavigation()).filter(e=>e.slug==='new-in'||e.slug==='special-prices').map(e=>({kind:e.slug==='new-in'?'new' as const:'special' as const,label:e.name,href:sectionPath(e.slug)}));
   const response = await cataloguerFetch<CataloguerPage<CataloguerCategory>>("categories", {
     page: 1,
     limit: 100,
@@ -102,7 +113,11 @@ export async function getHeaderMerchandisingLinks(): Promise<HeaderMerchandising
   return links;
 }
 
-export async function getCatalogCategories(variant: Exclude<CatalogVariant, "merchandising">): Promise<CatalogCategory[]> {
+export async function getCatalogCategories(variant: Exclude<CatalogVariant, "merchandising">, section?: string): Promise<CatalogCategory[]> {
+  if(catalogEnabled()) {
+    const entry=(await getStoreNavigation()).find(e=>e.slug===(section??(variant==="h1"?"mobiliario-h1":variant==="collection"?"coleccion":"mobiliario")));
+    return entry?.filters.map(f=>({id:f.slug,name:f.name,productCount:f.productCount,imageUrl:f.imageUrl?new URL(f.imageUrl,process.env.CATALOG_API_URL).toString():"",href:sectionPath(entry.slug)+"?categoria="+encodeURIComponent(f.slug),roomIds:[],matchIds:[f.slug]}))??[];
+  }
   const groups = await getGroups(variant, "NAVIGATION", "CATALOG");
   const uniqueGroups = variant === "collection"
     ? Array.from(groups.reduce((byKey, group) => {
@@ -133,6 +148,10 @@ async function getGroups(variant: CatalogVariant, purpose: CataloguerGroup["purp
 }
 
 export async function getHomeCatalogueNavigation(): Promise<{ rooms: RoomCategory[]; categories: ProductCategory[] }> {
+  if(catalogEnabled()) {
+    const categories=await getCatalogCategories('general');
+    return {rooms:[{id:'todas',label:'Todas'}],categories:categories.map(c=>({id:c.id,name:c.name,imageUrl:c.imageUrl,href:c.href,roomIds:[]}))};
+  }
   const [navigation, filters] = await Promise.all([
     getGroups("general", "NAVIGATION", "HOME"),
     getGroups("general", "FILTER", "HOME"),
@@ -191,6 +210,7 @@ export async function getCatalogProductDetailResolved(
 }
 
 export async function getFeaturedProducts(limit = 5): Promise<CatalogProduct[]> {
+  if(catalogEnabled()) return (await getCatalogProductPage("general",{page:1,limit})).items;
   const page = await cataloguerFetch<CataloguerPage<CataloguerProduct>>("products", {
     page: 1,
     limit,
