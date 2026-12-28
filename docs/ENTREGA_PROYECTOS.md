@@ -1,5 +1,8 @@
 # Desarrollo de proyectos administrables desde Catalog
 
+La fuente de verdad de esta entrega es el código local publicado en Vercel.
+No se incorporaron cambios remotos divergentes al preparar este estado.
+
 La guía completa está en el repositorio privado **wegoxio/catalog**, archivo
 [`docs/ENTREGA_PROYECTOS_DESIGNHOF.md`](https://github.com/wegoxio/catalog/blob/main/docs/ENTREGA_PROYECTOS_DESIGNHOF.md).
 Incluye requisitos, arranque local, esquema/DTO, importación idempotente, permisos,
